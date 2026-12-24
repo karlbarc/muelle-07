@@ -8,6 +8,12 @@ FPS en Three.js para navegador de escritorio con WebGL 2, teclado y ratón. El m
 - **Cooperativo**. Entre 2 y 4 jugadores contra 16 hostiles. Sin fuego amigo.
 - **Todos contra todos**. Gana quien consiga 10 bajas.
 
+## Sigilo
+
+Mantén **C** al moverte para caminar sin hacer ruido. Los enemigos aún pueden verte y oír los disparos. En espacios abiertos pueden oír tus pasos hasta a 6,5 metros al caminar y 10 metros al correr. Los obstáculos reducen ese alcance. Si pierden el contacto visual, investigan la última posición que vieron u oyeron.
+
+En red también puedes oír a otros jugadores según su distancia y dirección. **M** silencia el audio de tu navegador sin cambiar lo que detectan los guardias.
+
 ## Jugar con amigos
 
 Entra en **Multijugador**, elige un nombre y crea una sala. Comparte la invitación con tu grupo. Los invitados pulsan **Estoy listo** y quien creó la sala inicia la partida. Haz clic en la vista de juego para capturar el ratón.
