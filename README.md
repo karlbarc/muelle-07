@@ -8,6 +8,10 @@ FPS en Three.js para navegador de escritorio con WebGL 2, teclado y ratón. El m
 - **Cooperativo**. Entre 2 y 4 jugadores contra 16 hostiles. Sin fuego amigo.
 - **Todos contra todos**. Gana quien consiga 10 bajas.
 
+## El puerto
+
+Desde la pasarela de la planta alta se ve el canal de entrada, con un remolcador, boyas y un faro sobre el rompeolas. Las grúas del atraque dan servicio al portacontenedores. Al otro lado del patio está el acceso de camiones. Las barandas y la barrera delimitan el área jugable de 972 m². El puerto exterior forma parte del paisaje.
+
 ## Sigilo
 
 Mantén **C** al moverte para caminar sin hacer ruido. Los enemigos aún pueden verte y oír los disparos. En espacios abiertos pueden oír tus pasos hasta a 6,5 metros al caminar y 10 metros al correr. Los obstáculos reducen ese alcance. Si pierden el contacto visual, investigan la última posición que vieron u oyeron.
